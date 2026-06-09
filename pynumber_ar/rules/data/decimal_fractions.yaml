@@ -1,0 +1,5 @@
+# Fractional-part overrides for decimal verbalization (input -> spoken).
+
+shared:
+  "75": "خمسة وسبعين"
+  "14": "واحد أربعة"

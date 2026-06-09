@@ -1,0 +1,24 @@
+# Units and suffixes matched after numbers in the token pipeline.
+# Add entries here to support new currencies or measure words without code changes.
+
+units:
+  - "%"
+  - "٪"
+  - "$"
+  - "درهم"
+  - "ريال"
+  - "جنيه"
+  - "دولار"
+  - "دينار"
+  - "كم"
+  - "متر"
+  - "طن"
+  - "طلب"
+  - "طلبات"
+  - "قطعة"
+  - "موظف"
+  - "رسالة"
+  - "فرع"
+  - "مليون"
+  - "مليار"
+  - "ألف"

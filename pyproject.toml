@@ -1,0 +1,59 @@
+[build-system]
+requires = ["setuptools>=61", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pynumber-ar"
+version = "0.3.0"
+description = "Verbalize numbers in Arabic (multi-dialect) and English for text-to-speech pipelines"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [
+    { name = "Tarjama" },
+]
+keywords = [
+    "arabic",
+    "tts",
+    "text-normalization",
+    "numbers",
+    "verbalization",
+    "pynini",
+    "fst",
+    "egyptian",
+    "gulf",
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Text Processing :: Linguistic",
+    "Topic :: Multimedia :: Sound/Audio :: Speech",
+]
+dependencies = [
+    "pynini>=2.1.5",
+    "pyyaml>=6.0",
+]
+
+[project.scripts]
+pynumber-ar-normalize = "pynumber_ar.cli:main"
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0",
+]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["pynumber_ar*"]
+
+[tool.setuptools.package-data]
+pynumber_ar = ["rules/data/*.yaml"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
